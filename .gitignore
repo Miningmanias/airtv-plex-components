@@ -1,0 +1,17 @@
+node_modules/
+.local/
+.env*
+*.pem
+*.key
+*.pcap*
+*.ts.gz
+*.zip
+*.tar*
+*.exe
+*.log
+*.bin
+*.img
+*.mp4
+*.m2ts
+*.mkv
+*.tsvideo
