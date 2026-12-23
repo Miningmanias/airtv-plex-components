@@ -1,0 +1,20 @@
+services:
+  airtv-plex-bridge:
+    build: .
+    image: airtv-plex-bridge:20261025
+    container_name: airtv-plex-bridge
+    network_mode: host
+    restart: unless-stopped
+    stop_grace_period: 30s
+    read_only: true
+    cap_drop: [ALL]
+    security_opt: [no-new-privileges:true]
+    tmpfs:
+      - "/tmp:rw,noexec,nosuid,size=32m"
+    environment:
+      AIRTV_BIND_HOST: 192.168.10.241
+      AIRTV_ALLOWED_PEERS: 192.168.10.241,127.0.0.1
+      AIRTV_HEALTH_ADDRESS: 192.168.10.241
+    volumes:
+      - ./.local/credentials.json:/app/.local/credentials.json:ro
+    command: [serve, '192.168.10.58', 'http://192.168.10.241:8098']

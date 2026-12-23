@@ -1,0 +1,28 @@
+services:
+  airtv-plex-bridge:
+    image: airtv-plex-bridge:2026.10.25-ds425-amd64
+    pull_policy: never
+    container_name: airtv-plex-bridge
+    network_mode: host
+    restart: unless-stopped
+    stop_grace_period: 30s
+    read_only: true
+    cap_drop: [ALL]
+    security_opt: [no-new-privileges:true]
+    tmpfs:
+      - "/tmp:rw,noexec,nosuid,size=32m"
+    environment:
+      AIRTV_DEVICE_USERNAME: ${AIRTV_DEVICE_USERNAME:-admin}
+      AIRTV_DEVICE_PASSWORD: ${AIRTV_DEVICE_PASSWORD:?Load PRIVATE-config.env in Portainer}
+      AIRTV_BIND_HOST: ${NAS_IP:-192.168.10.241}
+      AIRTV_ALLOWED_PEERS: ${PLEX_ALLOWED_IPS:-192.168.10.241,127.0.0.1}
+      AIRTV_HEALTH_ADDRESS: ${NAS_IP:-192.168.10.241}
+      AIRTV_HTTP_PORT: ${BRIDGE_PORT:-8098}
+      AIRTV_ENCODER_RESOLUTION: ${AIRTV_ENCODER_RESOLUTION:-12}
+      AIRTV_ENCODER_BITRATE_KBPS: ${AIRTV_ENCODER_BITRATE_KBPS:-5000}
+    command: [serve, '${AIRTV_HOST:-192.168.10.58}', 'http://${NAS_IP:-192.168.10.241}:${BRIDGE_PORT:-8098}']
+    logging:
+      driver: json-file
+      options:
+        max-size: 5m
+        max-file: '3'

@@ -1,0 +1,86 @@
+[
+  {
+    "sample": "1080-r2-single-cbs",
+    "bytes": 18408960,
+    "streams": [
+      {
+        "width": 1920,
+        "height": 1080,
+        "field_order": "tt",
+        "r_frame_rate": "30000/1001"
+      }
+    ],
+    "videoPackets": 611,
+    "mediaSpanSeconds": 20.353667,
+    "maximumFrameGapSeconds": 0.03336700000000192,
+    "gapsOver100ms": 0,
+    "backwardTimestamps": 0,
+    "tsAligned": true,
+    "deinterlaceDecodeSeconds": 18,
+    "decodeExitCode": 0,
+    "decodeErrors": ""
+  },
+  {
+    "sample": "1080-r2-dual-cbs",
+    "bytes": 6519840,
+    "streams": [
+      {
+        "width": 1280,
+        "height": 720,
+        "field_order": "tt",
+        "r_frame_rate": "30000/1001"
+      }
+    ],
+    "videoPackets": 1364,
+    "mediaSpanSeconds": 45.478767,
+    "maximumFrameGapSeconds": 0.033367000000005476,
+    "gapsOver100ms": 0,
+    "backwardTimestamps": 0,
+    "tsAligned": true,
+    "deinterlaceDecodeSeconds": 40,
+    "decodeExitCode": 0,
+    "decodeErrors": ""
+  },
+  {
+    "sample": "1080-r2-dual-nbc",
+    "bytes": 45255360,
+    "streams": [
+      {
+        "width": 1920,
+        "height": 1080,
+        "field_order": "tt",
+        "r_frame_rate": "30000/1001"
+      }
+    ],
+    "videoPackets": 1350,
+    "mediaSpanSeconds": 45.011633,
+    "maximumFrameGapSeconds": 0.033367000000005476,
+    "gapsOver100ms": 0,
+    "backwardTimestamps": 0,
+    "tsAligned": true,
+    "deinterlaceDecodeSeconds": 40,
+    "decodeExitCode": 0,
+    "decodeErrors": ""
+  },
+  {
+    "sample": "1080-r2-single-recheck",
+    "bytes": 45734760,
+    "streams": [
+      {
+        "width": 1920,
+        "height": 1080,
+        "field_order": "tt",
+        "r_frame_rate": "30000/1001"
+      }
+    ],
+    "videoPackets": 1361,
+    "mediaSpanSeconds": 45.378667,
+    "maximumFrameGapSeconds": 0.033367000000005476,
+    "gapsOver100ms": 0,
+    "backwardTimestamps": 0,
+    "tsAligned": true,
+    "deinterlaceDecodeSeconds": 40,
+    "decodeExitCode": 0,
+    "decodeErrors": ""
+  }
+]

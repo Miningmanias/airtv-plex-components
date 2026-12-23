@@ -1,0 +1,1514 @@
+[
+  {
+    "path": "",
+    "kind": 3,
+    "declaredBytes": 0
+  },
+  {
+    "path": "kernel_modules",
+    "kind": 3,
+    "declaredBytes": 0
+  },
+  {
+    "path": "dvr_app",
+    "kind": 3,
+    "declaredBytes": 0
+  },
+  {
+    "path": "scripts",
+    "kind": 3,
+    "declaredBytes": 0
+  },
+  {
+    "path": "mtw_app",
+    "kind": 3,
+    "declaredBytes": 0
+  },
+  {
+    "path": "me_app",
+    "kind": 3,
+    "declaredBytes": 0
+  },
+  {
+    "path": "lib",
+    "kind": 3,
+    "declaredBytes": 0
+  },
+  {
+    "path": "ps_app",
+    "kind": 3,
+    "declaredBytes": 0
+  },
+  {
+    "path": "app_mgr",
+    "kind": 3,
+    "declaredBytes": 0
+  },
+  {
+    "path": "utils",
+    "kind": 3,
+    "declaredBytes": 0
+  },
+  {
+    "path": "kernel_modules\\wifi",
+    "kind": 3,
+    "declaredBytes": 0
+  },
+  {
+    "path": "kernel_modules\\xc5drv",
+    "kind": 3,
+    "declaredBytes": 0
+  },
+  {
+    "path": "kernel_modules\\wifi\\ath6kl_usb.ko",
+    "kind": 1,
+    "declaredBytes": 609831,
+    "sha256": "671369fd245b505218f5962ca4294299326c678275a0b565ec3df9477cfa8259"
+  },
+  {
+    "path": "kernel_modules\\wifi\\compat.ko",
+    "kind": 1,
+    "declaredBytes": 16607,
+    "sha256": "e9a1ce53d8e9899d1c2e3f0dac744d3a0a72dda6cfe6a13ae0415878dfeca0a1"
+  },
+  {
+    "path": "kernel_modules\\wifi\\compat_firmware_class.ko",
+    "kind": 1,
+    "declaredBytes": 14413,
+    "sha256": "5f718fc4cb092a676fec99111109e2e556db16ad10674ea9bc1df3a6de2791ef"
+  },
+  {
+    "path": "kernel_modules\\wifi\\cfg80211.ko",
+    "kind": 1,
+    "declaredBytes": 263668,
+    "sha256": "9106e26b48328868a2f3e5183bfe13987065ba53ef19c291514e8803a0137857"
+  },
+  {
+    "path": "kernel_modules\\xc5drv\\xcode5drv.ko",
+    "kind": 1,
+    "declaredBytes": 1914008,
+    "sha256": "7a422091596d882ea9b0d6b2f6a9227a07508c6f63ca8ec9d8369f2bd838d1a3"
+  },
+  {
+    "path": "kernel_modules\\xc5drv\\rc.xcode5",
+    "kind": 1,
+    "declaredBytes": 2489,
+    "sha256": "b898ee5d277edbbe8b77561b88a21e9f939ecb08804fec93195e8b8198ca9565"
+  },
+  {
+    "path": "dvr_app\\dvr_app",
+    "kind": 1,
+    "declaredBytes": 6621804,
+    "sha256": "4ada01673ca1a4ec129c497a7ff1cb1aaf198f2f1548bb69969efb663f0baa71"
+  },
+  {
+    "path": "scripts\\application_launcher.sh",
+    "kind": 1,
+    "declaredBytes": 568,
+    "sha256": "638910f1dd07a2a249f9f44a7cc6584c34db3587f61dbf4cf2e15e23f14c73ed"
+  },
+  {
+    "path": "scripts\\fw5_partition_reinit.sh",
+    "kind": 1,
+    "declaredBytes": 479,
+    "sha256": "f96e34ac2299482392170b3a0793f83d472dacd7714136594dec2e458916e50b"
+  },
+  {
+    "path": "scripts\\ssl_decrypt.sh",
+    "kind": 1,
+    "declaredBytes": 2164,
+    "sha256": "59f3ba12182a8c5f00b00f744f1774e0729748872e34de04c505d709aaa80259"
+  },
+  {
+    "path": "scripts\\wifi_connect.sh",
+    "kind": 1,
+    "declaredBytes": 3217,
+    "sha256": "23bd529492fc5f30500303a050f8f181b5b3e2ea3ff5c915aaf359d3be6b77d3"
+  },
+  {
+    "path": "scripts\\hercules_ip_change.sh",
+    "kind": 1,
+    "declaredBytes": 3353,
+    "sha256": "dee6dfcbf3f122811655f9151f1c9b355f965fd0018ff5a2cdfa2025cb87b9cc"
+  },
+  {
+    "path": "scripts\\partition.sh",
+    "kind": 1,
+    "declaredBytes": 4946,
+    "sha256": "bbada0b21baf80e1495213bb5873ded770cf94eb9c7d8cb227410f61a3915855"
+  },
+  {
+    "path": "scripts\\main.sh",
+    "kind": 1,
+    "declaredBytes": 3562,
+    "sha256": "aa38030524d6d575d5148a859478aa6744f3578f4ccf4d79110ad4e651fb0cba"
+  },
+  {
+    "path": "scripts\\prediction_db_copy.sh",
+    "kind": 1,
+    "declaredBytes": 1035,
+    "sha256": "70eb59d838a51b68ba6c5e77c5ed706000220a36ec835b71778aef377949c4c2"
+  },
+  {
+    "path": "scripts\\auto_recovery_reset.sh",
+    "kind": 1,
+    "declaredBytes": 541,
+    "sha256": "6246727eeb974a2830105dae84167a949114ad92028e829e38dca426c6e26de3"
+  },
+  {
+    "path": "scripts\\process_kill_and_reboot.sh",
+    "kind": 1,
+    "declaredBytes": 6643,
+    "sha256": "91a64cdd69f32b1d263251f9c0723330aff2036fbf41deec3ae7771280cb904b"
+  },
+  {
+    "path": "scripts\\blink_boot_loading_led_with_count.sh",
+    "kind": 1,
+    "declaredBytes": 1146,
+    "sha256": "79cb68cd9a7adc38a00225fe4170b7ea6000b42c3174185047088f07b8643904"
+  },
+  {
+    "path": "scripts\\process_control.sh",
+    "kind": 1,
+    "declaredBytes": 8111,
+    "sha256": "dc35acc2354ecb61a263f0053ae432d3cd9e6f3b57ced1facb7ff9483b7de6e1"
+  },
+  {
+    "path": "scripts\\wifi_start.sh",
+    "kind": 1,
+    "declaredBytes": 2250,
+    "sha256": "26e65e3b8ddf8aae379916c03a90944ed01aff8051276ccdb359afee9538ce11"
+  },
+  {
+    "path": "scripts\\qos_file_decrypt.sh",
+    "kind": 1,
+    "declaredBytes": 1032,
+    "sha256": "401937a526ab5149b74d4fa6b6069fc0bc6b66ef33928e340b1be888763a979e"
+  },
+  {
+    "path": "scripts\\ssl_file_copy.sh",
+    "kind": 1,
+    "declaredBytes": 274,
+    "sha256": "3da0a0a9de851e2949235a067de414f9a64685fb181ecd277f09167cc59b99ae"
+  },
+  {
+    "path": "scripts\\crash_analytics_parser.sh",
+    "kind": 1,
+    "declaredBytes": 2261,
+    "sha256": "66de35966bc5a977770724fc16d756a2d738d75f1225cf0184d3cc2f6e6e71a5"
+  },
+  {
+    "path": "scripts\\print_cpu_usage_stats.sh",
+    "kind": 1,
+    "declaredBytes": 370,
+    "sha256": "dc713d6a2f6e2d18854cbe522a8c0a7644cfdda9c2360ea73c75290a035a3ae5"
+  },
+  {
+    "path": "scripts\\show_memory_status.sh",
+    "kind": 1,
+    "declaredBytes": 2390,
+    "sha256": "cd253bd42d6d9e4579efd349ce20674c3d267d89120465a2f5a93a4bc500c06f"
+  },
+  {
+    "path": "scripts\\reset_demods.sh",
+    "kind": 1,
+    "declaredBytes": 243,
+    "sha256": "737d977c8d06643533bf61c07ddd8dd26aee72402f3f7802db71eeeae411e140"
+  },
+  {
+    "path": "scripts\\cbfu_fw5_installer.sh",
+    "kind": 1,
+    "declaredBytes": 7780,
+    "sha256": "5dd2e97e3a8e45f38c549445a0552172c565ecb26f41d72ce2dd3552e020c946"
+  },
+  {
+    "path": "scripts\\fw5_info.txt",
+    "kind": 1,
+    "declaredBytes": 39,
+    "sha256": "bdc90e3c3469d8dd262cf29c8234663f5480d35735837c24c8e932129a8b8393"
+  },
+  {
+    "path": "scripts\\execute.sh",
+    "kind": 1,
+    "declaredBytes": 2762,
+    "sha256": "71bd30479fd48222fe939a5982509fd7b45627ec2f29f208ada144fbd1a76654"
+  },
+  {
+    "path": "scripts\\prepare_hdd_softlinks.sh",
+    "kind": 1,
+    "declaredBytes": 1447,
+    "sha256": "aafccb522d6c52af158aa7dcf851634672dcf512e4bd55da5a8f048cbfb77485"
+  },
+  {
+    "path": "scripts\\repair_hdd.sh",
+    "kind": 1,
+    "declaredBytes": 1016,
+    "sha256": "0387efe125e4cc87d308340ab66112027f9690fb91e35fd9fe711b86b372d7f6"
+  },
+  {
+    "path": "scripts\\cbfu_fw_install_led_pattern.sh",
+    "kind": 1,
+    "declaredBytes": 694,
+    "sha256": "3d886adc54fba6fd569879463c7f604292fb19c4ea649a117470d2606bc3c94d"
+  },
+  {
+    "path": "scripts\\me_fw_fatal_error_handling.sh",
+    "kind": 1,
+    "declaredBytes": 1275,
+    "sha256": "8eaaf4e3fb4dbe2014e584a044af900d4473cc277bdbb05e635ced5e6a583c8b"
+  },
+  {
+    "path": "scripts\\ssl.tar.gz.smime",
+    "kind": 1,
+    "declaredBytes": 8798,
+    "sha256": "d2240a9f14ce304e93beafe052b839011d70c0dfa7fe323d3a921f689e3eaf29"
+  },
+  {
+    "path": "scripts\\fw5_process_killer.sh",
+    "kind": 1,
+    "declaredBytes": 9720,
+    "sha256": "26779c4675a217f486981faeb664b0896a5b11cc9929875712a05dae50436500"
+  },
+  {
+    "path": "mtw_app\\mtw_app",
+    "kind": 1,
+    "declaredBytes": 487428,
+    "sha256": "71fe6f723a072f71ffbed488166e30b76080887197634ae0cfe47f7aeb1a5a65"
+  },
+  {
+    "path": "mtw_app\\flash.cfg",
+    "kind": 1,
+    "declaredBytes": 922,
+    "sha256": "ab3e9ffc0924ee58314fccfcbacca24a20745923423052d567e343e250b72296"
+  },
+  {
+    "path": "me_app\\me_app",
+    "kind": 1,
+    "declaredBytes": 1728096,
+    "sha256": "e223ea68d2f395c9ad3ad87ed25f9361fe4bac78399bfb94158c7c4e05e18231"
+  },
+  {
+    "path": "lib\\firmware",
+    "kind": 3,
+    "declaredBytes": 0
+  },
+  {
+    "path": "lib\\libstdc++.so.6",
+    "kind": 2,
+    "declaredBytes": 0,
+    "linkTarget": "libstdc++.so.6.0.13"
+  },
+  {
+    "path": "lib\\libcmn_ipc.so",
+    "kind": 1,
+    "declaredBytes": 7024,
+    "sha256": "c762b00213b84952587efd8ac35120aacd18c1b5d056df753119fb2f47773d8e"
+  },
+  {
+    "path": "lib\\libdnc.so",
+    "kind": 1,
+    "declaredBytes": 87376,
+    "sha256": "db2d13001fb16f61d2cfa221a5ef8dec0bc498cc99c48e4152b145de3e1352a7"
+  },
+  {
+    "path": "lib\\libm.so.0",
+    "kind": 2,
+    "declaredBytes": 0,
+    "linkTarget": "libm-0.9.30.3.so"
+  },
+  {
+    "path": "lib\\ld-uClibc.so",
+    "kind": 2,
+    "declaredBytes": 0,
+    "linkTarget": "ld-uClibc-0.9.30.3.so"
+  },
+  {
+    "path": "lib\\libglib-2.0.so",
+    "kind": 2,
+    "declaredBytes": 0,
+    "linkTarget": "libglib-2.0.so.0.2600.1"
+  },
+  {
+    "path": "lib\\libixml.so",
+    "kind": 2,
+    "declaredBytes": 0,
+    "linkTarget": "libixml.so.2.0.8"
+  },
+  {
+    "path": "lib\\libintl.so",
+    "kind": 2,
+    "declaredBytes": 0,
+    "linkTarget": "libintl.so.8.1.1"
+  },
+  {
+    "path": "lib\\libpthread-0.9.30.3.so",
+    "kind": 1,
+    "declaredBytes": 55280,
+    "sha256": "29582b2327ba57ae577d2756741f95fcea82951f61d6586f8f9ec6829d8c80d8"
+  },
+  {
+    "path": "lib\\libexpat.so.1.5.2",
+    "kind": 1,
+    "declaredBytes": 114492,
+    "sha256": "270b098246e0ba3292581d48b0f9304f9ba8f2e31b3a592580ffb6f5576d31c7"
+  },
+  {
+    "path": "lib\\libdbus-1.so.3",
+    "kind": 2,
+    "declaredBytes": 0,
+    "linkTarget": "libdbus-1.so.3.5.7"
+  },
+  {
+    "path": "lib\\ld-uClibc.so.0",
+    "kind": 2,
+    "declaredBytes": 0,
+    "linkTarget": "ld-uClibc-0.9.30.3.so"
+  },
+  {
+    "path": "lib\\librt-0.9.30.3.so",
+    "kind": 1,
+    "declaredBytes": 4468,
+    "sha256": "66741f44fa618714c47aefa61db1015625b96178410e1180334e64165ca5dde7"
+  },
+  {
+    "path": "lib\\libgobject-2.0.so.0.2600.1",
+    "kind": 1,
+    "declaredBytes": 233908,
+    "sha256": "eee336126ad2221c5261b8e0ec2124830f19587167acdda1a58466bf4c4dd07a"
+  },
+  {
+    "path": "lib\\libQtNetwork.so",
+    "kind": 2,
+    "declaredBytes": 0,
+    "linkTarget": "libQtNetwork.so.4.8.6"
+  },
+  {
+    "path": "lib\\libexpat.so.1",
+    "kind": 2,
+    "declaredBytes": 0,
+    "linkTarget": "libexpat.so.1.5.2"
+  },
+  {
+    "path": "lib\\libstates_ipc.so",
+    "kind": 1,
+    "declaredBytes": 31036,
+    "sha256": "4ab6110ab9bc09e31533d1957898f455835b10b5cbe55d791121495c06ead184"
+  },
+  {
+    "path": "lib\\libdbus-glib-1.so.2.2.0",
+    "kind": 1,
+    "declaredBytes": 111180,
+    "sha256": "320206a9741cdb7980d62b975c2a67d4ec350272e15e58730bc0560595919648"
+  },
+  {
+    "path": "lib\\libavformat.so.53",
+    "kind": 1,
+    "declaredBytes": 872296,
+    "sha256": "da1d59864900dcb9e7e35d4f747150a6ee9db3b43d89ebc610e771ddbc43740b"
+  },
+  {
+    "path": "lib\\libthreadutil.so.6.0.3",
+    "kind": 1,
+    "declaredBytes": 18220,
+    "sha256": "f8be44950cfdd8461dc20060de21a6ab1ca14e7b411523dae75514ec79c8b8c9"
+  },
+  {
+    "path": "lib\\libuuid.so.1",
+    "kind": 2,
+    "declaredBytes": 0,
+    "linkTarget": "libuuid.so.1.3.0"
+  },
+  {
+    "path": "lib\\libresolv-0.9.30.3.so",
+    "kind": 1,
+    "declaredBytes": 2120,
+    "sha256": "8b31194b444cde8b3cccf4a0c45a15a291bb731717aab4a61f7ec263fd6afc3b"
+  },
+  {
+    "path": "lib\\libcares.so.2",
+    "kind": 2,
+    "declaredBytes": 0,
+    "linkTarget": "libcares.so.2.0.0"
+  },
+  {
+    "path": "lib\\libcbfu_austin_evt.so",
+    "kind": 1,
+    "declaredBytes": 5384,
+    "sha256": "9d58af770ca7e9982f260e6b09f52439e7582528abba8a7165052e800ef42df4"
+  },
+  {
+    "path": "lib\\libutil.so",
+    "kind": 2,
+    "declaredBytes": 0,
+    "linkTarget": "libutil.so.0"
+  },
+  {
+    "path": "lib\\libQtDBus.so.4",
+    "kind": 2,
+    "declaredBytes": 0,
+    "linkTarget": "libQtDBus.so.4.8.6"
+  },
+  {
+    "path": "lib\\libgobject-2.0.so.0",
+    "kind": 2,
+    "declaredBytes": 0,
+    "linkTarget": "libgobject-2.0.so.0.2600.1"
+  },
+  {
+    "path": "lib\\libdhcp.so",
+    "kind": 1,
+    "declaredBytes": 5016,
+    "sha256": "b2202864716d14feb0fae395016bce53bd846cf67539d57fae63f54020dc6771"
+  },
+  {
+    "path": "lib\\libdebugutils.so",
+    "kind": 1,
+    "declaredBytes": 8464,
+    "sha256": "a127eb2cbc6879d78cdcb2c98bd4b9af3947424ee8964f00f001828b5d3948bd"
+  },
+  {
+    "path": "lib\\libQtCore.so.4.8",
+    "kind": 2,
+    "declaredBytes": 0,
+    "linkTarget": "libQtCore.so.4.8.6"
+  },
+  {
+    "path": "lib\\libpthread.so.0",
+    "kind": 2,
+    "declaredBytes": 0,
+    "linkTarget": "libpthread-0.9.30.3.so"
+  },
+  {
+    "path": "lib\\libavdevice.so.53",
+    "kind": 1,
+    "declaredBytes": 34024,
+    "sha256": "25fd91d1d8dee3722e65d9e31b0eb032c96dcd9b3b6831b3b3b3450b0263258a"
+  },
+  {
+    "path": "lib\\libmtw_ipc.so",
+    "kind": 1,
+    "declaredBytes": 16124,
+    "sha256": "260d0626b0491a7c12dc6759e4e6ec79e785b5e638f2c9af20a386a67a6e6a77"
+  },
+  {
+    "path": "lib\\libcares.so.2.0.0",
+    "kind": 1,
+    "declaredBytes": 49420,
+    "sha256": "fa58dd95e3e5c62e848e4226d610fa964f34d76cc4b32c75a9216742d6f73515"
+  },
+  {
+    "path": "lib\\libmd_ipc.so",
+    "kind": 1,
+    "declaredBytes": 19944,
+    "sha256": "0762cb497249a60d0fa9604d17905539778bebf45714a65164734e1b36f70c3b"
+  },
+  {
+    "path": "lib\\libcrypto.so",
+    "kind": 2,
+    "declaredBytes": 0,
+    "linkTarget": "libcrypto.so.1.0.0"
+  },
+  {
+    "path": "lib\\libQtNetwork.so.4.8.6",
+    "kind": 1,
+    "declaredBytes": 698068,
+    "sha256": "52bd3f3a6b0c320c9e2ba15ac965919d3f1828017193adeee20837b85c905a4f"
+  },
+  {
+    "path": "lib\\libwifi_ctrl.so",
+    "kind": 1,
+    "declaredBytes": 47712,
+    "sha256": "6b5ff8811b3a68e912628c5aa187b423bd2aa23fab200f6c3935158681141a72"
+  },
+  {
+    "path": "lib\\libQtCore.so",
+    "kind": 2,
+    "declaredBytes": 0,
+    "linkTarget": "libQtCore.so.4.8.6"
+  },
+  {
+    "path": "lib\\libled_drv.so",
+    "kind": 1,
+    "declaredBytes": 12324,
+    "sha256": "f2615b9f1b59a76cc98b61614c12a24ed294c358283c0fd2444d1b1c3b940c55"
+  },
+  {
+    "path": "lib\\libexpat.so",
+    "kind": 2,
+    "declaredBytes": 0,
+    "linkTarget": "libexpat.so.1.5.2"
+  },
+  {
+    "path": "lib\\libgmodule-2.0.so",
+    "kind": 2,
+    "declaredBytes": 0,
+    "linkTarget": "libgmodule-2.0.so.0.2600.1"
+  },
+  {
+    "path": "lib\\libQtXml.so.4.8.6",
+    "kind": 1,
+    "declaredBytes": 177996,
+    "sha256": "ff18c6f94aa42f4ff4486839fe8820afef583f8aa3d281ba46596b9ed3f6adf0"
+  },
+  {
+    "path": "lib\\libQtDBus.so.4.8.6",
+    "kind": 1,
+    "declaredBytes": 386036,
+    "sha256": "a6bff333500622ca6249e1cba17729644726b019142b3faa3e413151a628f904"
+  },
+  {
+    "path": "lib\\libQtXml.so.4",
+    "kind": 2,
+    "declaredBytes": 0,
+    "linkTarget": "libQtXml.so.4.8.6"
+  },
+  {
+    "path": "lib\\libz.so.1",
+    "kind": 2,
+    "declaredBytes": 0,
+    "linkTarget": "libz.so.1.2.7"
+  },
+  {
+    "path": "lib\\libgthread-2.0.so",
+    "kind": 2,
+    "declaredBytes": 0,
+    "linkTarget": "libgthread-2.0.so.0.2600.1"
+  },
+  {
+    "path": "lib\\libswscale.so.2",
+    "kind": 1,
+    "declaredBytes": 145536,
+    "sha256": "db00aa439e97811de2bd030aeae62cdc4cc53153dbd37906cd2fd51749e8f742"
+  },
+  {
+    "path": "lib\\libgthread-2.0.so.0",
+    "kind": 2,
+    "declaredBytes": 0,
+    "linkTarget": "libgthread-2.0.so.0.2600.1"
+  },
+  {
+    "path": "lib\\libdebug_ipc.so",
+    "kind": 1,
+    "declaredBytes": 20900,
+    "sha256": "c6e684b184792b9c070ffeddd764f8625fcf9e26a044d09fa33ada8d99da8527"
+  },
+  {
+    "path": "lib\\libm.so",
+    "kind": 2,
+    "declaredBytes": 0,
+    "linkTarget": "libm.so.0"
+  },
+  {
+    "path": "lib\\libQtDBus.so.4.8",
+    "kind": 2,
+    "declaredBytes": 0,
+    "linkTarget": "libQtDBus.so.4.8.6"
+  },
+  {
+    "path": "lib\\libQtDBus.so",
+    "kind": 2,
+    "declaredBytes": 0,
+    "linkTarget": "libQtDBus.so.4.8.6"
+  },
+  {
+    "path": "lib\\libQtSql.so.4.8.6",
+    "kind": 1,
+    "declaredBytes": 586536,
+    "sha256": "03751a318b3572a107b5c5f3193a830413a21d5c5725deda329f81b85fbf1d16"
+  },
+  {
+    "path": "lib\\librt.so.0",
+    "kind": 2,
+    "declaredBytes": 0,
+    "linkTarget": "librt-0.9.30.3.so"
+  },
+  {
+    "path": "lib\\libnsl.so.0",
+    "kind": 2,
+    "declaredBytes": 0,
+    "linkTarget": "libnsl-0.9.30.3.so"
+  },
+  {
+    "path": "lib\\libutil-0.9.30.3.so",
+    "kind": 1,
+    "declaredBytes": 4796,
+    "sha256": "452dc72e2ccb83d296ed3da7358135fe7be08462a6c7d03504287c6d9c0cc054"
+  },
+  {
+    "path": "lib\\libcurl.so.4",
+    "kind": 2,
+    "declaredBytes": 0,
+    "linkTarget": "libcurl.so.4.2.0"
+  },
+  {
+    "path": "lib\\libcurl.so",
+    "kind": 2,
+    "declaredBytes": 0,
+    "linkTarget": "libcurl.so.4.2.0"
+  },
+  {
+    "path": "lib\\libgobject-2.0.so",
+    "kind": 2,
+    "declaredBytes": 0,
+    "linkTarget": "libgobject-2.0.so.0.2600.1"
+  },
+  {
+    "path": "lib\\libQtNetwork.so.4.8",
+    "kind": 2,
+    "declaredBytes": 0,
+    "linkTarget": "libQtNetwork.so.4.8.6"
+  },
+  {
+    "path": "lib\\libdbus-glib-1.so.2",
+    "kind": 2,
+    "declaredBytes": 0,
+    "linkTarget": "libdbus-glib-1.so.2.2.0"
+  },
+  {
+    "path": "lib\\ld-uClibc-0.9.30.3.so",
+    "kind": 1,
+    "declaredBytes": 20812,
+    "sha256": "50c21c21b5726d02837ec9907758e7be131432fc52daf4f0aaa43db3c0327b1a"
+  },
+  {
+    "path": "lib\\libdl.so.0",
+    "kind": 2,
+    "declaredBytes": 0,
+    "linkTarget": "libdl-0.9.30.3.so"
+  },
+  {
+    "path": "lib\\libQtXml.so",
+    "kind": 2,
+    "declaredBytes": 0,
+    "linkTarget": "libQtXml.so.4.8.6"
+  },
+  {
+    "path": "lib\\libuuid.so.1.3.0",
+    "kind": 1,
+    "declaredBytes": 14548,
+    "sha256": "23e65c8404ae9e4a32ccfc8ed9338c0b3bcfdee50ac9516674d2cab776970e53"
+  },
+  {
+    "path": "lib\\libjson.so.0.0.1",
+    "kind": 1,
+    "declaredBytes": 21628,
+    "sha256": "38de898467fc1dc74ba426fcb9163e1c76f2d1afcb51ea455af12606bde55124"
+  },
+  {
+    "path": "lib\\libavcodec.so.53",
+    "kind": 1,
+    "declaredBytes": 7586732,
+    "sha256": "2ee296c112cb3696e0137b4629c996fd107e9fddc8e7d7fb6198248c8195b92a"
+  },
+  {
+    "path": "lib\\libavutil.so.51",
+    "kind": 1,
+    "declaredBytes": 104364,
+    "sha256": "36ef27cbefb3044dd46f67e3278ebb2a7502c443ca239fa146781b6008a694e5"
+  },
+  {
+    "path": "lib\\libgmodule-2.0.so.0",
+    "kind": 2,
+    "declaredBytes": 0,
+    "linkTarget": "libgmodule-2.0.so.0.2600.1"
+  },
+  {
+    "path": "lib\\libthread_db.so.1",
+    "kind": 2,
+    "declaredBytes": 0,
+    "linkTarget": "libthread_db-0.9.30.3.so"
+  },
+  {
+    "path": "lib\\libparted.so",
+    "kind": 2,
+    "declaredBytes": 0,
+    "linkTarget": "libparted.so.2"
+  },
+  {
+    "path": "lib\\libgcc_s.so",
+    "kind": 1,
+    "declaredBytes": 135,
+    "sha256": "8ecba4e125a2ce55a56ce526fa9096fefe92d841ab62dbde606ba56b5c833554"
+  },
+  {
+    "path": "lib\\libjsonsigner.so",
+    "kind": 1,
+    "declaredBytes": 31616,
+    "sha256": "ff47ba656017c7c68ba3691434376c45d0a7a60dffd60f6206dd6806dca92162"
+  },
+  {
+    "path": "lib\\libintl.so.8.1.1",
+    "kind": 1,
+    "declaredBytes": 32316,
+    "sha256": "5b6e873ae7b353f30c6ac0741987f2de50ffa043dc082d4e3fd973b3451a7b18"
+  },
+  {
+    "path": "lib\\libdwnldr_ipc.so",
+    "kind": 1,
+    "declaredBytes": 26932,
+    "sha256": "b5119704d54b8abb9ecd165131458e198f96178232cf137dfefa1199894a962c"
+  },
+  {
+    "path": "lib\\libdatastrg_ipc.so",
+    "kind": 1,
+    "declaredBytes": 65560,
+    "sha256": "63c7cab5082d4e34a448d688e93eacba7ca7cad4aa85430cd2f3a376f2fad897"
+  },
+  {
+    "path": "lib\\libglib-2.0.so.0.2600.1",
+    "kind": 1,
+    "declaredBytes": 899436,
+    "sha256": "f091f0d235f3874ef4e8faafe3f5438ac4467aaaa6ea171c6bc83b9f13709ab3"
+  },
+  {
+    "path": "lib\\libixml.so.2",
+    "kind": 2,
+    "declaredBytes": 0,
+    "linkTarget": "libixml.so.2.0.8"
+  },
+  {
+    "path": "lib\\librt.so",
+    "kind": 2,
+    "declaredBytes": 0,
+    "linkTarget": "librt.so.0"
+  },
+  {
+    "path": "lib\\libgio-2.0.so.0",
+    "kind": 2,
+    "declaredBytes": 0,
+    "linkTarget": "libgio-2.0.so.0.2600.1"
+  },
+  {
+    "path": "lib\\libnsl.so",
+    "kind": 2,
+    "declaredBytes": 0,
+    "linkTarget": "libnsl.so.0"
+  },
+  {
+    "path": "lib\\libc.so",
+    "kind": 1,
+    "declaredBytes": 491,
+    "sha256": "bb4ef6890a3e4b0736b406604c7f64c0bd5147923ca348efc2ee01ff681bd3c5"
+  },
+  {
+    "path": "lib\\libgio-2.0.so",
+    "kind": 2,
+    "declaredBytes": 0,
+    "linkTarget": "libgio-2.0.so.0.2600.1"
+  },
+  {
+    "path": "lib\\firmware\\ath6k",
+    "kind": 3,
+    "declaredBytes": 0
+  },
+  {
+    "path": "lib\\firmware\\xc5fw2.bin",
+    "kind": 1,
+    "declaredBytes": 3041556,
+    "sha256": "79299257f919edf66b16bcadf9cfd084cfe30af11f9233560d853ad3c9558e79"
+  },
+  {
+    "path": "lib\\firmware\\xc5fw1.bin",
+    "kind": 1,
+    "declaredBytes": 6138492,
+    "sha256": "95ad028d30e9fce0f3d197a6c83523e377b2cff68766bcfdc8475f73958cefa7"
+  },
+  {
+    "path": "lib\\firmware\\ath6k\\AR6004",
+    "kind": 3,
+    "declaredBytes": 0
+  },
+  {
+    "path": "lib\\firmware\\ath6k\\AR6004\\hw1.3",
+    "kind": 3,
+    "declaredBytes": 0
+  },
+  {
+    "path": "lib\\firmware\\ath6k\\AR6004\\hw1.3\\fw.ram.bin",
+    "kind": 1,
+    "declaredBytes": 60099,
+    "sha256": "07c18e7a9b60f77ba3f1adbc5424d15aa3f00c9526f922dc437dedc167ee5592"
+  },
+  {
+    "path": "lib\\firmware\\ath6k\\AR6004\\hw1.3\\bdata.bin",
+    "kind": 1,
+    "declaredBytes": 6144,
+    "sha256": "183636945f91c23f3cdeefb44d1ba2f49ff2725ce1721061bb8d14b9049ae694"
+  },
+  {
+    "path": "lib\\libsys_evts_ipc.so",
+    "kind": 1,
+    "declaredBytes": 13140,
+    "sha256": "87e18c605260241ff6a5ccb463795eefef1dd4b5f9001f491727a7c5fec73f53"
+  },
+  {
+    "path": "lib\\libstdc++.so",
+    "kind": 2,
+    "declaredBytes": 0,
+    "linkTarget": "libstdc++.so.6.0.13"
+  },
+  {
+    "path": "lib\\libparted.so.2",
+    "kind": 2,
+    "declaredBytes": 0,
+    "linkTarget": "libparted.so.2.0.0"
+  },
+  {
+    "path": "lib\\libutil.so.0",
+    "kind": 2,
+    "declaredBytes": 0,
+    "linkTarget": "libutil-0.9.30.3.so"
+  },
+  {
+    "path": "lib\\librc_ipc.so",
+    "kind": 1,
+    "declaredBytes": 48036,
+    "sha256": "005fc0cb03e1181ebe2210091d48bcbaedd2a60f853937468b61947af3a9ac05"
+  },
+  {
+    "path": "lib\\libavio_ipc.so",
+    "kind": 1,
+    "declaredBytes": 37296,
+    "sha256": "c7a70db7412ab18c6a09d5dd057bf82373ad98cb2f417b6d9632a746a1482ffc"
+  },
+  {
+    "path": "lib\\libglib-2.0.so.0",
+    "kind": 2,
+    "declaredBytes": 0,
+    "linkTarget": "libglib-2.0.so.0.2600.1"
+  },
+  {
+    "path": "lib\\libQtSql.so.4.8",
+    "kind": 2,
+    "declaredBytes": 0,
+    "linkTarget": "libQtSql.so.4.8.6"
+  },
+  {
+    "path": "lib\\libixml.so.2.0.8",
+    "kind": 1,
+    "declaredBytes": 27084,
+    "sha256": "ed0596635c70e86c403fbe8574ddc741ead50e2965f9ea2f0157daf95141e4a6"
+  },
+  {
+    "path": "lib\\libboard.so",
+    "kind": 1,
+    "declaredBytes": 3816,
+    "sha256": "b065cc4a7855ca3ac02544ade8f7a83232d0a214eaddf9fac27ded724339c59d"
+  },
+  {
+    "path": "lib\\libgthread-2.0.so.0.2600.1",
+    "kind": 1,
+    "declaredBytes": 14980,
+    "sha256": "e3bf8880d4f29fb1939f66fcf5b400e00d728a9ee6a167a47d0c7eac148fe195"
+  },
+  {
+    "path": "lib\\libQtSql.so.4",
+    "kind": 2,
+    "declaredBytes": 0,
+    "linkTarget": "libQtSql.so.4.8.6"
+  },
+  {
+    "path": "lib\\libthread_db-0.9.30.3.so",
+    "kind": 1,
+    "declaredBytes": 10340,
+    "sha256": "57efdfefff8ee7f7bf4f31a4bc1cbe151155efd5cc5b9525ad482b982018e9df"
+  },
+  {
+    "path": "lib\\libcrypt.so.0",
+    "kind": 2,
+    "declaredBytes": 0,
+    "linkTarget": "libcrypt-0.9.30.3.so"
+  },
+  {
+    "path": "lib\\libjson.so",
+    "kind": 2,
+    "declaredBytes": 0,
+    "linkTarget": "libjson.so.0.0.1"
+  },
+  {
+    "path": "lib\\libssl.so",
+    "kind": 2,
+    "declaredBytes": 0,
+    "linkTarget": "libssl.so.1.0.0"
+  },
+  {
+    "path": "lib\\libuuid.so",
+    "kind": 2,
+    "declaredBytes": 0,
+    "linkTarget": "libuuid.so.1"
+  },
+  {
+    "path": "lib\\libdbus-glib-1.so",
+    "kind": 2,
+    "declaredBytes": 0,
+    "linkTarget": "libdbus-glib-1.so.2.2.0"
+  },
+  {
+    "path": "lib\\libupnp.so.6.3.2",
+    "kind": 1,
+    "declaredBytes": 101884,
+    "sha256": "9680a49a46d93b5dea87c4d594bb88ca1cdbc6637f362e65c37c6b0abc52a16c"
+  },
+  {
+    "path": "lib\\libhw_engine.so",
+    "kind": 1,
+    "declaredBytes": 43668,
+    "sha256": "e4770d6f969a48480510d9aa7a57d66ae4e803e6f924cf8969ca19da441869a2"
+  },
+  {
+    "path": "lib\\libuClibc-0.9.30.3.so",
+    "kind": 1,
+    "declaredBytes": 524100,
+    "sha256": "26d88635a765c88e2a6b0a52d6c4e00cc23e374598334cc41c0054efb9d1a72e"
+  },
+  {
+    "path": "lib\\libgmodule-2.0.so.0.2600.1",
+    "kind": 1,
+    "declaredBytes": 9492,
+    "sha256": "75aa704b0fbe32776ef1a8e1ec45841d6d4494671df9bf790aab332b391adec5"
+  },
+  {
+    "path": "lib\\libupnp.so.6",
+    "kind": 2,
+    "declaredBytes": 0,
+    "linkTarget": "libupnp.so.6.3.2"
+  },
+  {
+    "path": "lib\\libbacktrace.so",
+    "kind": 1,
+    "declaredBytes": 5152,
+    "sha256": "2d69babb612edeb0c831cc5965837a71e5b21ee41f1045b2455708f448a621ce"
+  },
+  {
+    "path": "lib\\libdbus-1.so.3.5.7",
+    "kind": 1,
+    "declaredBytes": 308404,
+    "sha256": "df9870cb63ae9e7dec4b4ce2eaceb431417964a7c39743fde786ea282faca11a"
+  },
+  {
+    "path": "lib\\libavfilter.so.2",
+    "kind": 1,
+    "declaredBytes": 112012,
+    "sha256": "24fca75083e18f6c58a0d31ef7bb4eab4934fee9c11a109ad8b28a38709d39a1"
+  },
+  {
+    "path": "lib\\libcurl.so.4.2.0",
+    "kind": 1,
+    "declaredBytes": 294688,
+    "sha256": "9aded6f4554585462be7fb63d9c20b6ae40e454b2d03f0d4ba4a1066c2b86a14"
+  },
+  {
+    "path": "lib\\libdl.so",
+    "kind": 2,
+    "declaredBytes": 0,
+    "linkTarget": "libdl.so.0"
+  },
+  {
+    "path": "lib\\libdl-0.9.30.3.so",
+    "kind": 1,
+    "declaredBytes": 8752,
+    "sha256": "86d89b3a445fded04aa0ac9ed1d99e93556292f53a493505033c90681d1a29ae"
+  },
+  {
+    "path": "lib\\libanalytics.so",
+    "kind": 1,
+    "declaredBytes": 43372,
+    "sha256": "baa5d2c89ba618ebac36278e6f46ed8e2e73de92f551774d61076feb50abc63c"
+  },
+  {
+    "path": "lib\\libcrypt.so",
+    "kind": 2,
+    "declaredBytes": 0,
+    "linkTarget": "libcrypt.so.0"
+  },
+  {
+    "path": "lib\\libdvr_mgr_ipc.so",
+    "kind": 1,
+    "declaredBytes": 16268,
+    "sha256": "44cee2ff3e8f5433361c5886ffdf5b92d96e6cd1538ac9944fc0b958d459d0ac"
+  },
+  {
+    "path": "lib\\libthread_db.so",
+    "kind": 2,
+    "declaredBytes": 0,
+    "linkTarget": "libthread_db.so.1"
+  },
+  {
+    "path": "lib\\libcrypt-0.9.30.3.so",
+    "kind": 1,
+    "declaredBytes": 9468,
+    "sha256": "46931c7d083fa94733793feee876f69d77bb5facdb46ea0dbea1b51ed9576cb2"
+  },
+  {
+    "path": "lib\\libm-0.9.30.3.so",
+    "kind": 1,
+    "declaredBytes": 57572,
+    "sha256": "c24afd1d36c5a3068a3e11fa8a65c37c7338befdeef3e537c2407be8b767caad"
+  },
+  {
+    "path": "lib\\libQtXml.so.4.8",
+    "kind": 2,
+    "declaredBytes": 0,
+    "linkTarget": "libQtXml.so.4.8.6"
+  },
+  {
+    "path": "lib\\libintl.so.8",
+    "kind": 2,
+    "declaredBytes": 0,
+    "linkTarget": "libintl.so.8.1.1"
+  },
+  {
+    "path": "lib\\libthreadutil.so.6",
+    "kind": 2,
+    "declaredBytes": 0,
+    "linkTarget": "libthreadutil.so.6.0.3"
+  },
+  {
+    "path": "lib\\libresolv.so",
+    "kind": 2,
+    "declaredBytes": 0,
+    "linkTarget": "libresolv.so.0"
+  },
+  {
+    "path": "lib\\libz.so",
+    "kind": 2,
+    "declaredBytes": 0,
+    "linkTarget": "libz.so.1.2.7"
+  },
+  {
+    "path": "lib\\libch_mgr_ipc.so",
+    "kind": 1,
+    "declaredBytes": 16484,
+    "sha256": "af05f04fac01ec08f0bede98d294b734e61147e93cd65927278618c2c2d8b1dd"
+  },
+  {
+    "path": "lib\\libssl.so.1.0.0",
+    "kind": 1,
+    "declaredBytes": 327596,
+    "sha256": "947c0463eb94f0ac0ccab12019561017f8b563564e630fdfa57d84d4461981cf"
+  },
+  {
+    "path": "lib\\libQtCore.so.4.8.6",
+    "kind": 1,
+    "declaredBytes": 2659552,
+    "sha256": "60ae2dabe1942b1b9761fb11fcd113d603525f39b8dfa585b70c6210acec4e45"
+  },
+  {
+    "path": "lib\\libnsl-0.9.30.3.so",
+    "kind": 1,
+    "declaredBytes": 2116,
+    "sha256": "cc1b2f6276e519f076a07dfdc8308f2d764ae4ff795619aa768f4c1c9bf3a9ed"
+  },
+  {
+    "path": "lib\\libresolv.so.0",
+    "kind": 2,
+    "declaredBytes": 0,
+    "linkTarget": "libresolv-0.9.30.3.so"
+  },
+  {
+    "path": "lib\\libpthread.so",
+    "kind": 2,
+    "declaredBytes": 0,
+    "linkTarget": "libpthread.so.0"
+  },
+  {
+    "path": "lib\\libgio-2.0.so.0.2600.1",
+    "kind": 1,
+    "declaredBytes": 836852,
+    "sha256": "5620268eebbdafd7e4ea306d051b6fcb74802bcc203e644578fcc4a2337f7530"
+  },
+  {
+    "path": "lib\\libparted.so.2.0.0",
+    "kind": 1,
+    "declaredBytes": 448228,
+    "sha256": "2805b7dd29776d82fd66978d031ac6ce3a24b7860ae4f6597d978adc651f3bbc"
+  },
+  {
+    "path": "lib\\libQtNetwork.so.4",
+    "kind": 2,
+    "declaredBytes": 0,
+    "linkTarget": "libQtNetwork.so.4.8.6"
+  },
+  {
+    "path": "lib\\libupnp.so",
+    "kind": 2,
+    "declaredBytes": 0,
+    "linkTarget": "libupnp.so.6.3.2"
+  },
+  {
+    "path": "lib\\libz.so.1.2.7",
+    "kind": 1,
+    "declaredBytes": 80580,
+    "sha256": "729d207a9b0bbd3fa604210704cd35141ee4c141c46378682316091bffa67b18"
+  },
+  {
+    "path": "lib\\libjson.so.0",
+    "kind": 2,
+    "declaredBytes": 0,
+    "linkTarget": "libjson.so.0.0.1"
+  },
+  {
+    "path": "lib\\libQtSql.so",
+    "kind": 2,
+    "declaredBytes": 0,
+    "linkTarget": "libQtSql.so.4.8.6"
+  },
+  {
+    "path": "lib\\libgcc_s.so.1",
+    "kind": 1,
+    "declaredBytes": 51228,
+    "sha256": "6071bcdce1aa598ea71f794295f0a8283333ecdc2ec9ec2fd5d3e023979f71ed"
+  },
+  {
+    "path": "lib\\libQtCore.so.4",
+    "kind": 2,
+    "declaredBytes": 0,
+    "linkTarget": "libQtCore.so.4.8.6"
+  },
+  {
+    "path": "lib\\libcares.so",
+    "kind": 2,
+    "declaredBytes": 0,
+    "linkTarget": "libcares.so.2.0.0"
+  },
+  {
+    "path": "lib\\libcrypto.so.1.0.0",
+    "kind": 1,
+    "declaredBytes": 1487768,
+    "sha256": "3709e0b255351dcca80c9d52c10c996286a5437cdf03554301e4d55df61cf22e"
+  },
+  {
+    "path": "lib\\libstdc++.so.6.0.13",
+    "kind": 1,
+    "declaredBytes": 988772,
+    "sha256": "193c54097f04145b702c5d9fe215218fcd624081a4c5c78734d14c790a1b998b"
+  },
+  {
+    "path": "lib\\libdbus-1.so",
+    "kind": 2,
+    "declaredBytes": 0,
+    "linkTarget": "libdbus-1.so.3.5.7"
+  },
+  {
+    "path": "lib\\libapp_frmw_ipc.so",
+    "kind": 1,
+    "declaredBytes": 21492,
+    "sha256": "2e2a10b4cf40c9f706bfc3ff4a9474d041e25a3d8a9d5e80f26cd09fce0a7544"
+  },
+  {
+    "path": "lib\\libsignal_handler.so",
+    "kind": 1,
+    "declaredBytes": 8048,
+    "sha256": "0109821e0f81e28aa4a71452b8c31b68828ac96a215f53703c7cde856467dc67"
+  },
+  {
+    "path": "lib\\libthreadutil.so",
+    "kind": 2,
+    "declaredBytes": 0,
+    "linkTarget": "libthreadutil.so.6.0.3"
+  },
+  {
+    "path": "lib\\libc.so.0",
+    "kind": 2,
+    "declaredBytes": 0,
+    "linkTarget": "libuClibc-0.9.30.3.so"
+  },
+  {
+    "path": "ps_app\\QOS.json",
+    "kind": 1,
+    "declaredBytes": 1850,
+    "sha256": "781f2e56fbe987abad5050eb7d5dc2e2faa130264ef4243d1839abcf5111f7d0"
+  },
+  {
+    "path": "ps_app\\sbsdk_qos_key.txt",
+    "kind": 1,
+    "declaredBytes": 75,
+    "sha256": "ecca43ec70ad7452fe904c8afb8e6d066ef16300bada88227c0f4f66d8c963ee"
+  },
+  {
+    "path": "ps_app\\ps_app",
+    "kind": 1,
+    "declaredBytes": 3644368,
+    "sha256": "db8f92b0a4564e4086900059f004c4a8f6e2face6052ebc537f24ada94279419"
+  },
+  {
+    "path": "app_mgr\\manifest_normal.smime",
+    "kind": 1,
+    "declaredBytes": 11998,
+    "sha256": "879d37db2eb8ebc6b5664c4553fd6ef000a046ff75fffe5c4a7f1e54c82d33d9"
+  },
+  {
+    "path": "app_mgr\\manifest_critical.smime",
+    "kind": 1,
+    "declaredBytes": 3943,
+    "sha256": "201566b64e1ae9af12e196dc09e8ccd400677f5615ec8411c16fe988d7dcccef"
+  },
+  {
+    "path": "app_mgr\\app_mgr",
+    "kind": 1,
+    "declaredBytes": 2264640,
+    "sha256": "705e9b0ff9b8506d87039ae7f1dedbccef74d76c1ca57b89387499eac85d70c9"
+  },
+  {
+    "path": "app_mgr\\flash.cfg",
+    "kind": 1,
+    "declaredBytes": 922,
+    "sha256": "ab3e9ffc0924ee58314fccfcbacca24a20745923423052d567e343e250b72296"
+  },
+  {
+    "path": "utils\\wifi",
+    "kind": 3,
+    "declaredBytes": 0
+  },
+  {
+    "path": "utils\\log_enc",
+    "kind": 3,
+    "declaredBytes": 0
+  },
+  {
+    "path": "utils\\ssh",
+    "kind": 3,
+    "declaredBytes": 0
+  },
+  {
+    "path": "utils\\D-bus",
+    "kind": 3,
+    "declaredBytes": 0
+  },
+  {
+    "path": "utils\\hdd_mgmt",
+    "kind": 3,
+    "declaredBytes": 0
+  },
+  {
+    "path": "utils\\cacert.pem",
+    "kind": 1,
+    "declaredBytes": 233263,
+    "sha256": "50a6277ec69113f00c5fd45f09e8b97a4b3e32daa35d3a95ab30137a55386cef"
+  },
+  {
+    "path": "utils\\wifi\\wpa_cli",
+    "kind": 1,
+    "declaredBytes": 78068,
+    "sha256": "16d49db781421e8e461a5cfa7825bd7abd5568c58b9128c6f106b4c69449c2a3"
+  },
+  {
+    "path": "utils\\wifi\\tx99",
+    "kind": 1,
+    "declaredBytes": 5356,
+    "sha256": "633cf8c40682256f881278598fff8863667035ac8640745e1c47231bdcb18d1d"
+  },
+  {
+    "path": "utils\\wifi\\wpa_passphrase",
+    "kind": 1,
+    "declaredBytes": 37616,
+    "sha256": "0ac0afb3e52d73c4172070d6fc6872f83689c231c930374a8ea43d21248afe7d"
+  },
+  {
+    "path": "utils\\wifi\\wpa_supplicant",
+    "kind": 1,
+    "declaredBytes": 1272348,
+    "sha256": "73e4b90eaf1993ff3e3b760a16c68b603631a46a94f2e3915a6497b63b3ff23b"
+  },
+  {
+    "path": "utils\\wifi\\wpa.conf.backup",
+    "kind": 1,
+    "declaredBytes": 55,
+    "sha256": "36e4f6249e0dcc3423ef2403a54bfcb407d9e16b01ba61caad43aefcd8f4807e"
+  },
+  {
+    "path": "utils\\wifi\\athtst",
+    "kind": 1,
+    "declaredBytes": 37980,
+    "sha256": "0d1008f92e9dc74b34e3daec18f5be9625a4b7037fc1e5ecaae608a12b5cf533"
+  },
+  {
+    "path": "utils\\wifi\\iperf",
+    "kind": 1,
+    "declaredBytes": 52636,
+    "sha256": "d6a6cf2a894d6664437e8b6be8fd69182945d0a3fc076ce3ab4e2d80c9995a2a"
+  },
+  {
+    "path": "utils\\wifi\\udhcpd_slingota.conf",
+    "kind": 1,
+    "declaredBytes": 217,
+    "sha256": "a6f239a3ed3b6d4d33b39e852f7e78fc2f0f1fd75289c63590409d6ee0b3272b"
+  },
+  {
+    "path": "utils\\wifi\\empty.conf",
+    "kind": 1,
+    "declaredBytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "utils\\log_enc\\setup_log_enc_key.sh",
+    "kind": 1,
+    "declaredBytes": 1090,
+    "sha256": "388df2980eac3de529f8ee4961e6bc9c0b56bf8618d615c5f6ef7a50fc74607c"
+  },
+  {
+    "path": "utils\\log_enc\\initialize_log_enc.sh",
+    "kind": 1,
+    "declaredBytes": 1370,
+    "sha256": "e6594d0878175221807929cb196160ea669638d4c5723b7a94f71235f4a4d9bb"
+  },
+  {
+    "path": "utils\\ssh\\genrandpass",
+    "kind": 1,
+    "declaredBytes": 5888,
+    "sha256": "87ad2cbd7329fb53388118f7a2e90bf5f8541100f560f878fdd88aa695517c6f"
+  },
+  {
+    "path": "utils\\ssh\\dropbearkey",
+    "kind": 1,
+    "declaredBytes": 51424,
+    "sha256": "08b892c848f14aa361336cdf5afeb2aebd60ba21f6ad48f832763f1846e69778"
+  },
+  {
+    "path": "utils\\ssh\\initialize_ssh.sh",
+    "kind": 1,
+    "declaredBytes": 1314,
+    "sha256": "315d1eaf63009443880fd963366ccbe3edc258fe1edbcc606c307ea3477ede5b"
+  },
+  {
+    "path": "utils\\ssh\\setup_pass.sh",
+    "kind": 1,
+    "declaredBytes": 654,
+    "sha256": "c8e4b5bee10b40e0885c4de5cad1f1087227d91af8ebd1271ac9fab2c6eee4e3"
+  },
+  {
+    "path": "utils\\ssh\\test_pub_key.bin",
+    "kind": 1,
+    "declaredBytes": 256,
+    "sha256": "dd2ba5242915df069ed325bd79419a155302e339a04c6e25fe0ecb3c8d33302d"
+  },
+  {
+    "path": "utils\\ssh\\prod_pub_key.bin",
+    "kind": 1,
+    "declaredBytes": 256,
+    "sha256": "1a7249ad187944ab0aacc8dcca3c0aaf0df9f2bb7b1892562aeddef0978725ae"
+  },
+  {
+    "path": "utils\\ssh\\dropbear",
+    "kind": 1,
+    "declaredBytes": 152504,
+    "sha256": "904ec88bfb46d27e5aa30f569270f3a074c321855ad01fbfd325ade586ff8c76"
+  },
+  {
+    "path": "utils\\D-bus\\dbus-1",
+    "kind": 3,
+    "declaredBytes": 0
+  },
+  {
+    "path": "utils\\D-bus\\dbus-1\\system.d",
+    "kind": 3,
+    "declaredBytes": 0
+  },
+  {
+    "path": "utils\\D-bus\\dbus-1\\session.d",
+    "kind": 3,
+    "declaredBytes": 0
+  },
+  {
+    "path": "utils\\D-bus\\dbus-1\\system.d\\test.conf",
+    "kind": 1,
+    "declaredBytes": 875,
+    "sha256": "3633388ced6cf5452e19df1a90a2d1d13af99dc6ee417f84c3061397201c15d4"
+  },
+  {
+    "path": "utils\\D-bus\\dbus-1\\session.d\\temp.conf",
+    "kind": 1,
+    "declaredBytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "utils\\D-bus\\dbus-1\\system.conf",
+    "kind": 1,
+    "declaredBytes": 3127,
+    "sha256": "e450ac4eeaffad281148abe5a84fd6661bf829dab89640b109870aea49d59800"
+  },
+  {
+    "path": "utils\\D-bus\\dbus-1\\session.conf",
+    "kind": 1,
+    "declaredBytes": 2771,
+    "sha256": "66c9d8d3bffce88fae5a781411c01ca6d54a5264cd1a90173e53659d2f376e32"
+  },
+  {
+    "path": "utils\\D-bus\\dbus-daemon",
+    "kind": 1,
+    "declaredBytes": 445308,
+    "sha256": "14da595d8a9b7fde4f206c448ba756e7d7a7c1d2946f8ba80dc5941657b55fe0"
+  },
+  {
+    "path": "utils\\D-bus\\dbus-launch",
+    "kind": 1,
+    "declaredBytes": 16652,
+    "sha256": "d7b398da7f2489b54a1bb737dcb55751b8ce8fb99a31d452d53915b6dbfe556d"
+  },
+  {
+    "path": "utils\\print_channel_map",
+    "kind": 1,
+    "declaredBytes": 5464,
+    "sha256": "314458bdc5091cb0af3d9aa0bc28788ba1af1d064be23ad0e0ec9db10e0d7e2e"
+  },
+  {
+    "path": "utils\\hdd_mgmt\\xfs_repair",
+    "kind": 1,
+    "declaredBytes": 469904,
+    "sha256": "48197b3cf405b7cf27bc778c04e45c60760cdb4142e3344b70828bdfa2c28303"
+  },
+  {
+    "path": "utils\\hdd_mgmt\\mkfs.xfs",
+    "kind": 1,
+    "declaredBytes": 273684,
+    "sha256": "34d114469bd9d623d86afe7a6323b759fcabc64f66a642db6e0ead8470a1c156"
+  },
+  {
+    "path": "utils\\hdd_mgmt\\blkid",
+    "kind": 1,
+    "declaredBytes": 36828,
+    "sha256": "216842f848a159b4de127dce5939f21023035ed5c7b61c8f4949799b9f01c39f"
+  },
+  {
+    "path": "utils\\hdd_mgmt\\partprobe",
+    "kind": 1,
+    "declaredBytes": 6468,
+    "sha256": "bac2c39edf7aca9fb8de0ef3ac8e3765f392d1d4dca17cfc911da8adcb3e3161"
+  },
+  {
+    "path": "utils\\hdd_mgmt\\parted",
+    "kind": 1,
+    "declaredBytes": 67196,
+    "sha256": "5ad00a01c0cefbcac4327df7724da50aa10114a002a12a5a789adb740f41e36d"
+  },
+  {
+    "path": "utils\\hdd_mgmt\\udevadm",
+    "kind": 1,
+    "declaredBytes": 153664,
+    "sha256": "6adb8e8dd04cfdf2415a9db688e2c72c154c815c7b043a19400a5a34f282bf30"
+  },
+  {
+    "path": "utils\\wdi",
+    "kind": 1,
+    "declaredBytes": 292812,
+    "sha256": "6844420adf0ba99a8630459e10940a22c3b0bae45af0c14e5b6de254de21fcc0"
+  },
+  {
+    "path": "utils\\analytics_proc",
+    "kind": 1,
+    "declaredBytes": 56892,
+    "sha256": "d7fe3b3db0595729426f5cfddf6a951b16e65f2a3e4d1d9652d6512f075bf5b9"
+  },
+  {
+    "path": "utils\\cleanfd_exec",
+    "kind": 1,
+    "declaredBytes": 3932,
+    "sha256": "f9f2b22f270c244a4609bf0d6da4760bbe1956cca4fb5041a4b9b16dc327f8cd"
+  },
+  {
+    "path": "utils\\gpiosdk",
+    "kind": 1,
+    "declaredBytes": 359128,
+    "sha256": "1fa9e7e88d242442cd30b13e79502a07b38bffaf3c7eb10b067553d66992514d"
+  }
+]

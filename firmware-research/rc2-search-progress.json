@@ -1,0 +1,12 @@
+{
+  "next": 678621609984,
+  "total": 1099511627776,
+  "percent": 61.72027587890625,
+  "elapsedSecondsThisRun": 400.05906840700004,
+  "recovered": true,
+  "cipher": "RC2-40",
+  "payload": "PKCS7 signedData",
+  "signatureMathVerified": true,
+  "signerTrustChainVerified": false,
+  "gzipCrcVerified": true
+}

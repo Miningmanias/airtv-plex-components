@@ -1,0 +1,70 @@
+[
+  {
+    "name": "appfsRecovery",
+    "skipped": "placeholder URL in manifest"
+  },
+  {
+    "name": "uImageMain",
+    "source": "http://cbfu-prod.slingbox.com/Rooster/Rooster_3_5_164/slingota_prodsecure_nand_mtd2_fw4m_3_5_143.bin",
+    "file": "firmware-research\\vendor-rooster-3.5.164\\slingota_prodsecure_nand_mtd2_fw4m_3_5_143.bin",
+    "bytes": 4522016,
+    "expectedBytes": 4522016,
+    "sizeMatches": true,
+    "sha256": "a2853b4a697d8255d0dcddafce1473bd1855067daea056116d84c0467e04c821",
+    "crc32": 690009000,
+    "manifestCrc": 690009000,
+    "prefix": "fc8465977a66114d3867330e"
+  },
+  {
+    "name": "FW3",
+    "source": "http://cbfu-prod.slingbox.com/Rooster/Rooster_3_5_164/slingota_prodsecure_spi_fw3.bin",
+    "file": "firmware-research\\vendor-rooster-3.5.164\\slingota_prodsecure_spi_fw3.bin",
+    "bytes": 327680,
+    "expectedBytes": 327680,
+    "sizeMatches": true,
+    "sha256": "6263fe53a6d976bb052b0db298e6e992458870c413fb481c70b26072cd916e5b",
+    "crc32": 1558795816,
+    "manifestCrc": 1558795816,
+    "prefix": "196d6b4b5772187d9a08b319"
+  },
+  {
+    "name": "FW2",
+    "source": "http://cbfu-prod.slingbox.com/Rooster/Rooster_3_5_164/slingota_prodsecure_spi_fw2.bin",
+    "file": "firmware-research\\vendor-rooster-3.5.164\\slingota_prodsecure_spi_fw2.bin",
+    "bytes": 12288,
+    "expectedBytes": 12288,
+    "sizeMatches": true,
+    "sha256": "d23e86eadef13c61adb002993372f382d3a4f01106589660eb7e344993284a96",
+    "crc32": 2579441064,
+    "manifestCrc": -1715526232,
+    "prefix": "23005f95f88766057fe843a1"
+  },
+  {
+    "name": "FW1",
+    "skipped": "placeholder URL in manifest"
+  },
+  {
+    "name": "uImageRecovery",
+    "source": "http://cbfu-prod.slingbox.com/Rooster/Rooster_3_5_164/slingota_prodsecure_nand_mtd1_fw4r.bin",
+    "file": "firmware-research\\vendor-rooster-3.5.164\\slingota_prodsecure_nand_mtd1_fw4r.bin",
+    "bytes": 20635744,
+    "expectedBytes": 20635744,
+    "sizeMatches": true,
+    "sha256": "151de0036e91db2eae23ad78e7927698eeb834b6a3c4c4e0d7d69572f6a03449",
+    "crc32": 3033004378,
+    "manifestCrc": 3033004378,
+    "prefix": "5b79d512e4cb8a305733f573"
+  },
+  {
+    "name": "sbCore",
+    "source": "http://cbfu-prod.slingbox.com/Rooster/Rooster_3_5_164/Rooster_3_5_164-fw5.tar",
+    "file": "firmware-research\\vendor-rooster-3.5.164\\Rooster_3_5_164-fw5.tar",
+    "bytes": 22476800,
+    "expectedBytes": 22476800,
+    "sizeMatches": true,
+    "sha256": "57f654d876ab1d88690f2ebefa86af63d068ec67d807a8f2f569bdc1fc5a9a62",
+    "crc32": 2340551275,
+    "manifestCrc": null,
+    "prefix": "6677352e7961666673322e67"
+  }
+]
